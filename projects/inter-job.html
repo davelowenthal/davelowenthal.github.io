@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inter-Job Optimization in HPC Systems</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../teaching/index.html">Teaching</a></li>
+      <li><a href="../research/index.html" class="active">Research</a></li>
+      <li><a href="../publications/index.html">Publications</a></li>
+      <li><a href="../students/index.html">Students</a></li>
+      <li><a href="../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <h1>Inter-Job Optimization in HPC Systems</h1>
+    <p>Rethinking System Software for Overprovisioned, High-Performance Computing Systems</p>
+  </div>
+</div>
+
+<main>
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div class="card-header">Project Overview</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+      <p>The HPC community is focused on achieving exaflop performance — roughly a 30-fold improvement over the best supercomputers of the last decade. Because of practical, financial, and environmental concerns, the Department of Energy has set a power limit of 20 megawatts for achieving an exaflop. Since today's top machines consume between 5 and 20 megawatts yet remain far from exaflop performance, significant hardware and software advances are necessary.</p>
+      <p>One promising hardware direction is <em>overprovisioned systems</em> — machines containing more nodes than can be fully powered simultaneously. While overprovisioned systems have the potential to significantly improve power and performance, software will need to be redesigned to support them.</p>
+      <p>The focus of this project is to design and implement software infrastructure supporting overprovisioned systems. The key advance is support for <strong>system-wide optimizations</strong> that span multiple applications — in stark contrast to the current per-application optimization focus in HPC. The developed software consists of a job profiler, a multi-job scheduler, and a cluster-wide run-time system that jointly optimizes multiple applications.</p>
+      <p style="font-size:.85rem;color:var(--gray);border-top:1px solid var(--border);padding-top:.85rem;">Supported by the National Science Foundation (NSF) under grant no. CNS-1526015. Any opinions, findings, and conclusions expressed are those of the author(s) and do not necessarily reflect the views of NSF.</p>
+    </div>
+  </div>
+
+  <div class="two-col" style="align-items:start;">
+    <div class="card">
+      <div class="card-header">People</div>
+      <div class="card-body">
+        <div class="person-block">
+          <div class="pdetail" style="font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);">Faculty</div>
+          <div class="pname" style="margin-top:.3rem;">David K. Lowenthal</div>
+        </div>
+        <div class="person-block" style="margin-top:.75rem;">
+          <div class="pdetail" style="font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);">Graduate Students</div>
+          <div class="pname" style="margin-top:.3rem;"><a href="http://www.cs.arizona.edu/~lsavoie">Lee Savoie</a></div>
+          <div class="pname"><a href="https://www.cs.arizona.edu/~smiths949">Staci Smith</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Publications</div>
+      <div class="card-body" style="padding-top:.5rem;padding-bottom:.5rem;">
+        <div class="pub-entry">
+          <div class="pub-title">I/O Aware Power Shifting</div>
+          <div class="pub-authors">L. Savoie, D. Lowenthal, B. de Supinski, T. Islam, K. Mohror, B. Rountree, M. Schulz</div>
+          <div class="pub-venue">IPDPS, May 2016</div>
+          <div class="pub-links"><a href="../publications/papers/ipdps16.pdf">PDF</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conductor: A Run-Time System for Exascale Computing</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../teaching/index.html">Teaching</a></li>
+      <li><a href="../research/index.html" class="active">Research</a></li>
+      <li><a href="../publications/index.html">Publications</a></li>
+      <li><a href="../students/index.html">Students</a></li>
+      <li><a href="../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <h1>Conductor</h1>
+    <p>A Run-Time System for Exascale Computing</p>
+  </div>
+</div>
+
+<main>
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div class="card-header">Project Overview</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+      <p>One of the critical problems in reaching the exascale computing goal is power. Exascale systems have a target power constraint of 20 megawatts, yet today's petascale systems — with performance at least two orders of magnitude below prospective exascale systems — consume around 5 megawatts. Hardware improvements alone will not bridge this gap.</p>
+      <p>We are developing a run-time system called <strong>Conductor</strong> to address the power issue. The overall goal is to produce near-optimal application performance under a prescribed power bound. Conductor carries this out by allocating power both between and within nodes:</p>
+      <ul style="padding-left:1.5rem;display:flex;flex-direction:column;gap:.4rem;">
+        <li><strong>Power Scheduling</strong> — Addresses the inter-node case, allocating power across nodes to maximize aggregate performance.</li>
+        <li><strong>Power Gating</strong> — Addresses the intra-node case by powering off individual components in a fine-grain manner beyond what architectures currently provide.</li>
+        <li><strong>User Annotations</strong> — Allows users to assist Conductor in cases where power scheduling and gating alone are insufficient.</li>
+      </ul>
+      <p>Conductor is essential to achieving exascale performance on nontrivial applications and will help push toward the exascale goal — an important national priority that will impact many application domains.</p>
+      <p style="font-size:.85rem;color:var(--gray);border-top:1px solid var(--border);padding-top:.85rem;">Supported by the National Science Foundation (NSF) under grant no. CNS-1216829. Any opinions, findings, and conclusions expressed are those of the author(s) and do not necessarily reflect the views of NSF.</p>
+    </div>
+  </div>
+
+  <div class="two-col" style="align-items:start;">
+    <div class="card">
+      <div class="card-header">People</div>
+      <div class="card-body">
+        <div class="person-block">
+          <div class="pdetail" style="font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);">Faculty</div>
+          <div class="pname" style="margin-top:.3rem;">David K. Lowenthal</div>
+        </div>
+        <div class="person-block" style="margin-top:.75rem;">
+          <div class="pdetail" style="font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);">Graduate Students</div>
+          <div class="pname" style="margin-top:.3rem;"><a href="https://people.llnl.gov/patki1">Tapasya Patki</a></div>
+          <div class="pname"><a href="http://www.cs.arizona.edu/~lsavoie">Lee Savoie</a></div>
+        </div>
+        <div class="person-block" style="margin-top:.75rem;">
+          <div class="pdetail" style="font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);">Undergraduates</div>
+          <div class="pname" style="margin-top:.3rem;"><a href="http://www.cs.arizona.edu/~smiths949">Staci Smith</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Publications</div>
+      <div class="card-body" style="padding-top:.5rem;padding-bottom:.5rem;">
+        <div class="pub-entry">
+          <div class="pub-title">Adaptive Configuration Selection for Power-Constrained Heterogeneous Systems</div>
+          <div class="pub-authors">P. Bailey, D.K. Lowenthal, V. Ravi, B. de Supinski, B. Rountree, M. Schulz</div>
+          <div class="pub-venue">ICPP, September 2014</div>
+          <div class="pub-links"><a href="../publications/papers/icpp14.pdf">PDF</a></div>
+        </div>
+        <div class="pub-entry">
+          <div class="pub-title">Exploring Hardware Overprovisioning in Power-Constrained High Performance Computing</div>
+          <div class="pub-authors">T. Patki, D.K. Lowenthal, B. Rountree, M. Schulz, B. de Supinski</div>
+          <div class="pub-venue">ICS, June 2013</div>
+          <div class="pub-links"><a href="../publications/papers/ics13.pdf">PDF</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+</body>
+</html>

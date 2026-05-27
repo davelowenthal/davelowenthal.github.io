@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamically Sized Arrays in C — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Dynamically Sized Arrays in C</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>In C and C++, array bounds must be constant expressions in declarations. You cannot write:</p>
+      <pre style="background:#f1f5f9;border-radius:6px;padding:1rem;overflow-x:auto;font-size:.85rem;"><code>int N;
+double A[N][N];</code></pre>
+
+      <p>For experimentation, it is desirable to allow the user to input the size of an array. This can be simulated in C using a vector of vectors. To create a simulated N&times;N array:</p>
+      <pre style="background:#f1f5f9;border-radius:6px;padding:1rem;overflow-x:auto;font-size:.85rem;"><code>A = (double **) malloc (sizeof(double *) * N);
+for (i = 0; i &lt; N; i++)
+  A[i] = (double *) malloc (sizeof(double) * N);</code></pre>
+
+      <p>Now you can simply reference <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">A[i][j]</code>. It is <strong>NOT</strong> a 2-D array; it is a vector of vectors. The expression <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">A[i]</code> is a pointer (<code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">A</code> is a vector of pointers); <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">A[i]</code> gives the address of the start of another vector.</p>
+
+      <p>You should draw a picture to make sure you understand what is going on.</p>
+
+      <p>The above method may not be ideal because the vectors are not contiguous. You can allocate contiguous memory with:</p>
+      <pre style="background:#f1f5f9;border-radius:6px;padding:1rem;overflow-x:auto;font-size:.85rem;"><code>tmp = (double *) malloc (sizeof(double) * N * N);
+A   = (double **) malloc (sizeof(double *) * N);
+for (i = 0; i &lt; N; i++)
+  A[i] = &amp;tmp[i * N];</code></pre>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+cat absence.html lecs.html communications.html readings.html duedates.html grading.html topics.html illness-emergency.html help.html conduct.html names.html malware.html drc.html safety.html CrisisContacts.html honesty.html additional.html > syllabus.html

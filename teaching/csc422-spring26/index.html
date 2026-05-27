@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSc 422 — Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="main.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <!a href="syllabus.html">Full Syllabus (original)</a>
+  </div>
+</div>
+
+<main>
+  <div class="two-col">
+
+    <!-- Left: main content -->
+    <div>
+
+      <div class="card">
+        <div class="card-header">Course Description</div>
+        <div class="card-body" style="display:flex;flex-direction:column;gap:.8rem;">
+          <p>Concepts and applications of parallel and distributed programs. Process interaction using shared variables and message passing; parallel computing; development of correct programs; general problem solving techniques; scientific computing; distributed systems. Programming assignments on multiple processor machines.</p>
+          <p><strong>Prerequisites:</strong> CSc 252, 345, and 352</p>
+          <a href="https://d2l.arizona.edu/d2l/home/1703917" target="_blank"
+             style="display:inline-block;background:var(--red);color:#fff;padding:.45rem 1rem;border-radius:6px;font-weight:600;font-size:.875rem;margin-top:.25rem;">
+            Open D2L Course Site →
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Topics Covered</div>
+        <div class="card-body" style="padding-top:.75rem;padding-bottom:.75rem;">
+          <ul class="topic-list">
+            <li>Writing parallel programs</li>
+            <li>Shared-memory synchronization: critical sections, locks, semaphores, monitors, barriers</li>
+            <li>Distributed-memory communication: message passing, rendezvous</li>
+            <li>Shared- and distributed-memory programming paradigms</li>
+            <li>Applications: peer-to-peer computing, map/reduce, data-parallel computing</li>
+            <li>Languages and libraries for parallel computing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Course Objectives &amp; Outcomes</div>
+        <div class="card-body" style="display:flex;flex-direction:column;gap:.6rem;">
+          <p>The course covers how to write concurrent and parallel programs, how to ensure correct concurrent program behavior through synchronization, and various parallel and distributed computing application areas.</p>
+          <p>At the end of the course, students will understand multithreaded, parallel, and distributed programming and related concepts such as synchronization and communication.</p>
+        </div>
+      </div>
+
+    </div><!-- /left -->
+
+    <!-- Right: sidebar -->
+    <aside class="sidebar">
+
+      <div class="card">
+        <div class="card-header">Logistics</div>
+        <div class="card-body" style="padding-top:.6rem;padding-bottom:.6rem;">
+          <div class="info-grid" style="grid-template-columns:1fr;">
+
+            <div class="info-item">
+              <div class="label">Lectures</div>
+              <div class="value">TR 8:00–9:15 am</div>
+              <div style="font-size:.8rem;color:var(--gray);">McClelland Park 103</div>
+            </div>
+
+            <div class="info-item">
+              <div class="label">Final Exam</div>
+              <div class="value">Thursday, May 14</div>
+              <div style="font-size:.8rem;color:var(--gray);">8:00–10:00 am</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Instructor</div>
+        <div class="card-body" style="padding-top:.6rem;padding-bottom:.6rem;">
+          <div class="person-block">
+            <div class="pname">David Lowenthal</div>
+            <div class="pdetail">705 Gould-Simpson</div>
+            <div class="pdetail">dkl [at] cs.arizona.edu</div>
+          </div>
+          <div class="person-block" style="margin-top:.6rem;">
+            <div class="pdetail" style="font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);">Office Hours</div>
+            <div class="pdetail">Tue &amp; Thu 9:30–10:00 (in person)</div>
+            <div class="pdetail">Wed 10:30–11:30 (Zoom)</div>
+            <div class="pdetail">By appointment</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Teaching Assistants</div>
+        <div class="card-body" style="padding-top:.6rem;padding-bottom:.6rem;">
+          <div class="person-block">
+            <div class="pname">Soren Abrams</div>
+            <div class="pdetail">siabrams [at] arizona.edu</div>
+            <div class="pdetail">Office hrs: Tue &amp; Thu 12:00–1:30</div>
+          </div>
+          <div class="person-block" style="margin-top:.6rem;">
+            <div class="pname">Nathan Oswald</div>
+            <div class="pdetail">nathanoswald1 [at] arizona.edu</div>
+            <div class="pdetail">Office hrs: Mon 3:30–4:30, Thu 1:30–2:30</div>
+          </div>
+          <div class="person-block" style="margin-top:.6rem;">
+            <div class="pname">Amyra White</div>
+            <div class="pdetail">amyraawhite [at] arizona.edu</div>
+            <div class="pdetail">Office hrs: Mon 9:00–10:30, Wed 2:00–3:30</div>
+          </div>
+          <div class="pdetail" style="margin-top:.6rem;font-size:.8rem;color:var(--gray);">TA office hours in 938 Gould-Simpson</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Course Policies</div>
+        <div class="card-body" style="padding:.25rem 1.25rem;">
+          <ul class="link-list">
+            <li><a href="absence.html">Absence Policy <span class="arrow">›</span></a></li>
+            <li><a href="grading.html">Grading <span class="arrow">›</span></a></li>
+            <li><a href="honesty.html">Academic Integrity <span class="arrow">›</span></a></li>
+            <li><a href="conduct.html">Classroom Conduct <span class="arrow">›</span></a></li>
+            <li><a href="drc.html">Accessibility <span class="arrow">›</span></a></li>
+            <li><a href="illness-emergency.html">Illnesses &amp; Emergencies <span class="arrow">›</span></a></li>
+            <li><a href="CrisisContacts.html">Crisis Contacts <span class="arrow">›</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>

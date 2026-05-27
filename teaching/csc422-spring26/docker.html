@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docker Starter Guide — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Docker Starter Guide</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>Docker is a "virtualization" tool that creates an environment independent of your present environment, includes all tools needed for this course in one package, and most importantly ensures you, the TAs, and Gradescope all use the same versions of all tools. Docker implements <em>containers</em>, which fulfill most VM tasks while being much lighter on resources.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Installation</h3>
+      <p>Follow the instructions for your platform:</p>
+      <ul style="padding-left:1.5rem;">
+        <li><strong>Windows:</strong> Install <a href="https://learn.microsoft.com/en-us/windows/wsl/install">Windows Subsystem for Linux</a>, then <a href="https://docs.docker.com/desktop/setup/install/windows-install/">Docker Desktop for Windows</a>.</li>
+        <li><strong>macOS:</strong> Install <a href="https://docs.docker.com/desktop/setup/install/mac-install/">Docker Desktop for Mac</a>.</li>
+        <li><strong>Linux:</strong> Install <a href="https://docs.docker.com/desktop/setup/install/linux/">Docker Desktop for Linux</a>, with optional <a href="https://docs.docker.com/engine/install/linux-postinstall/">post-installation steps</a>.</li>
+      </ul>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Docker Terminology</h3>
+      <ul style="padding-left:1.5rem;">
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">Image</code>: A file containing all tools needed to replicate the environment. For this class the image is <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker.io/trimarknguyen/csc422-image</code>.</li>
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">Container</code>: From the image, containers execute the underlying guest OS and all provided tools.</li>
+      </ul>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Basic Docker Commands</h3>
+      <ul style="padding-left:1.5rem;">
+        <li>
+          <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker run [OPTIONS] [IMAGE]</code> — Create and start a new container from an existing image (always <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker.io/trimarknguyen/csc422-image</code>). Useful options:
+          <ul style="padding-left:1.5rem;margin-top:.35rem;">
+            <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">-ti</code> attaches a terminal.</li>
+            <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">-v [PATH_ON_HOST]:[PATH_IN_CONTAINER]</code> creates a shared directory (highly recommended).</li>
+            <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">--rm</code> deletes the container on exit.</li>
+            <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">--name [NAME]</code> renames the container.</li>
+          </ul>
+        </li>
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker ps [OPTIONS]</code> — Show running containers. <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">-a</code> also shows stopped ones.</li>
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker start [CONTAINER]</code> — Start a stopped container. The container can be referenced by name, full ID, or ID prefix.</li>
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker attach [CONTAINER]</code> — Attach a terminal to a running container.</li>
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker stop [CONTAINER]</code> — Stop a running container.</li>
+        <li><code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">docker rm [CONTAINER]</code> — Delete a container (must be stopped first, or use <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">-f</code> to force).</li>
+      </ul>
+      <p>Note: Most operations above (except creating and attaching to containers) can also be performed through the Docker Desktop GUI.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">General Recommendations</h3>
+      <ol style="padding-left:1.5rem;">
+        <li>You should only need to create one container throughout the course.</li>
+        <li>Exercise caution in shared directories — <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">rm</code> inside a container also deletes the file on the host.</li>
+        <li>To mount additional volumes, it is easier to delete your existing container and create a new one.</li>
+        <li>Inside containers you can install additional packages; however, the current image should already contain everything needed for the course.</li>
+      </ol>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Troubleshooting</h3>
+      <ul style="padding-left:1.5rem;">
+        <li>
+          <strong>Error:</strong> <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">Cannot connect to the Docker daemon at unix://home/username/.docker/desktop/docker.sock. Is the docker daemon running?</code><br />
+          Start Docker Desktop using the GUI, then retry your command.
+        </li>
+        <li>For other issues, join office hours or post on Piazza.</li>
+      </ul>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Alternatives</h3>
+      <p>If you have access to a Debian-based Linux machine and want to run the course tools natively, use the following command to install all required packages:</p>
+      <pre style="background:#f1f5f9;border-radius:6px;padding:1rem;overflow-x:auto;font-size:.85rem;"><code>sudo apt install -y gcc make gdb valgrind python3 openmpi-bin libopenmpi-dev python3-mpi4py</code></pre>
+      <p><strong>Do NOT</strong> run this command on department machines (including Lectura).</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>

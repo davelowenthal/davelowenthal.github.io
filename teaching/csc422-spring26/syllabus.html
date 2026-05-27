@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Absence Policy — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Absence and Class Participation Policy</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>
+        The University of Arizona's policy on Class Attendance, Participation, and Administrative
+        Drops governs expectations around attendance university-wide. You can review the full
+        policy in the
+        <a href="https://catalog.arizona.edu/policy/courses-credit/courses/class-attendance-participation"
+           target="_blank">UA Course Catalog</a>.
+      </p>
+
+      <p>
+        Absences for any sincerely held religious belief, observance, or practice will be
+        accommodated where reasonable. See the
+        <a href="http://policy.arizona.edu/human-resources/religious-accommodation-policy"
+           target="_blank">UA Religious Accommodation Policy</a> for details.
+      </p>
+
+      <p>
+        Absences pre-approved by the UA Dean of Students will be honored. See the
+        <a href="http://policy.arizona.edu/employmenthuman-resources/attendance"
+           target="_blank">UA Attendance Policy</a> for more information.
+      </p>
+
+      <p>
+        For CSc 422, there is no required attendance in the sense that I will not take roll.
+        However, <strong>daily quizzes will be given at the start of each class — i.e., at
+        8:00 am sharp</strong>. Missing a quiz means a zero for that quiz; there are no
+        make-ups except in extraordinary circumstances pre-approved by the instructor.
+        Consistent attendance is therefore strongly in your interest.
+      </p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lectures and Examples — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Lectures and Examples</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Lecture Policy</h3>
+      <p>Attendance at lectures is optional in the sense that no part of your grade is directly dependent on attendance. You are, however, responsible for all material covered in lectures, and there are daily quizzes at 8am. I will do my best to make lectures interesting; I believe you won't be able to simply read the notes and succeed.</p>
+      <p>Lectures will not be recorded.</p>
+      <p>During lecture, please do not hesitate to ask questions. You might think your question is silly, but more likely, many people are wondering the same thing.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Course Materials</h3>
+      <p>All lecture materials and examples are posted to the class D2L. Access D2L at <a href="https://d2l.arizona.edu/d2l/home/1703917">d2l.arizona.edu/d2l/home/1703917</a>.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Lecture Topics</h3>
+      <ul class="topic-list">
+        <li>Parallelizing programs, processes, threads</li>
+        <li>Basic concurrent programs</li>
+        <li>Critical sections, locks, and barriers</li>
+        <li>Semaphores and readers/writers</li>
+        <li>Monitors</li>
+        <li>Parallel scientific programming</li>
+        <li>Designing concurrent programs</li>
+        <li>Message passing basics, asynchronous vs. synchronous</li>
+        <li>MPI</li>
+        <li>Peer-to-peer systems</li>
+        <li>RPC and rendezvous</li>
+        <li>Distributed computing paradigms</li>
+        <li>Interacting peers, file servers</li>
+        <li>Map-Reduce</li>
+        <li>Logical Clocks</li>
+      </ul>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Communications — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Course Communications</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <div style="display:flex;flex-direction:column;gap:.4rem;padding:1rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+        <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gray);">Class Discussions &amp; Announcements</div>
+        <p style="font-size:.9rem;">
+          Class discussions and notes/clarifications from the TAs and me will go out via
+          <strong>Piazza</strong>. You are responsible for signing up for and checking Piazza
+          regularly throughout the semester.
+        </p>
+        <a href="https://piazza.com/class/miyi2tb1n106vm" target="_blank"
+           style="display:inline-block;align-self:flex-start;background:var(--blue);color:#fff;padding:.4rem .9rem;border-radius:6px;font-weight:600;font-size:.85rem;margin-top:.25rem;">
+          Open Piazza &rarr;
+        </a>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:.4rem;padding:1rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+        <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gray);">Personal &amp; Private Matters</div>
+        <p style="font-size:.9rem;">
+          If you have something personal to ask or share with me, please send it directly
+          by email rather than posting on Piazza. I aim to respond to email within one
+          business day.
+        </p>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:.4rem;padding:1rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+        <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gray);">Grades &amp; Due Dates</div>
+        <p style="font-size:.9rem;">
+          Grades are tracked on <strong>D2L</strong>. Due dates are posted on the D2L
+          calendar. Keep an eye on both Piazza and D2L so you do not miss any updates.
+        </p>
+        <a href="https://d2l.arizona.edu/d2l/home/1703917" target="_blank"
+           style="display:inline-block;align-self:flex-start;background:var(--red);color:#fff;padding:.4rem .9rem;border-radius:6px;font-weight:600;font-size:.85rem;margin-top:.25rem;">
+          Open D2L Course Site &rarr;
+        </a>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reading Materials — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Reading Materials</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>There is no required textbook for the course. If you can get your hands on an inexpensive copy, I recommend <em>Foundations of Multithreaded, Parallel, and Distributed Programming</em> by Andrews. The book has recently gone out of print, unfortunately.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Due Dates — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Due Dates &amp; Exam Schedule</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Important Dates</h3>
+      <p style="font-size:.9rem;color:var(--gray);">All dates are also on the D2L calendar.</p>
+      <div style="display:flex;flex-direction:column;gap:.5rem;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Programming Assignment 1</span>
+          <span style="color:var(--gray);font-size:.9rem;">Thursday, March 5th</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Programming Assignment 2</span>
+          <span style="color:var(--gray);font-size:.9rem;">Thursday, April 9th</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Programming Assignment 3</span>
+          <span style="color:var(--gray);font-size:.9rem;">Tuesday, May 5th</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">(Optional) Final Exam</span>
+          <span style="color:var(--gray);font-size:.9rem;">Thursday, May 14th, 8:00am–10:00am</span>
+        </div>
+      </div>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Final Examination</h3>
+      <p>The final exam is Thursday, May 14th, 8:00am–10:00am. See the <a href="https://www.registrar.arizona.edu/courses/final-examination-regulations-and-information">Final Exam Regulations</a> and the <a href="https://registrar.arizona.edu/faculty-staff-resources/room-course-scheduling/schedule-classes/final-exams/final-exams-spring-2026">Final Exam Schedule</a> for additional information.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Late Policy</h3>
+      <p>Unless otherwise specified, all assignments are due precisely at 8:00am on the due date. If your assignment is even one second late, it is late, without exception. Any missed exam will result in a grade of zero.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Makeup Policy for Students Who Register Late</h3>
+      <p>If you register late for the course, you will not be allowed to gain credit for any written assignments, quizzes, programs, or exams whose due date has already passed.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grading — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Grading Scale and Policies</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Grading Scale</h3>
+      <p>Grades are assigned on the usual A&ndash;E basis. Grading is absolute; there is no curve. Achieving 90% guarantees an A, 80% a B, and so on. (When final grades are assigned, an 85% could receive an A &mdash; but this is not a curve.) If everyone does A work, everyone gets an A.</p>
+      <p>To keep you informed of your grade throughout the semester, four fictitious students will receive grades for each graded item: <em>Minimum A</em>, <em>Minimum B</em>, etc.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Grade Breakdown</h3>
+      <div style="display:flex;flex-direction:column;gap:.5rem;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Five Optional Written Assignments</span>
+          <span style="color:var(--gray);font-size:.9rem;">0%</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Three Programming Assignments (5% each)</span>
+          <span style="color:var(--gray);font-size:.9rem;">15% total</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Daily Quizzes (equally weighted; lowest five dropped)</span>
+          <span style="color:var(--gray);font-size:.9rem;">85%</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:.6rem .9rem;background:var(--light);border:1px solid var(--border);border-radius:8px;">
+          <span style="font-weight:600;">Optional Final Exam</span>
+          <span style="color:var(--gray);font-size:.9rem;">Replaces 25% of quizzes if it helps you</span>
+        </div>
+      </div>
+      <p>Your final grade is computed as:<br />
+      <code style="background:#f1f5f9;padding:.1rem .35rem;border-radius:4px;font-size:.85rem;">max(15% programs + 85% quizzes, 15% programs + 60% quizzes + 25% final exam)</code></p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Grading Mechanics</h3>
+      <p>All grading is done via Gradescope. Access <a href="https://www.gradescope.com/courses/1194729">CSc 422 on Gradescope</a>.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Daily Quizzes</h3>
+      <p>There will be daily quizzes starting on the first day of class. Quizzes start at <strong>8:00am sharp in class</strong> and take approximately 5&ndash;10 minutes. They cover material from lectures and/or assignments. The lowest five quizzes are dropped. There are no excuses for missing a quiz; if you miss one, it counts as one of your five drops.</p>
+      <p>By 8:00am sharp, you should be in your seat, connected to the Internet, in "do not disturb" mode, have registered for the quiz (entered your name, ID, magic number, and quiz number), and clicked "Start Quiz." Once the quiz starts you must click to enter fullscreen mode. Exiting fullscreen (or laptop suspend) locks all your answers. Once you receive your magic number, you may not leave class until after the quiz is over.</p>
+      <p>All quizzes must be taken on your laptop (no phones or tablets). If you do not have a laptop and cannot afford one, please contact me; I can loan you a Chromebook.</p>
+      <p><em>Academic honesty note:</em> I am aware that elaborate methods to cheat on quizzes exist. If you attempt to cheat in one of these elaborate ways and are caught, a much harsher penalty than the minimum will be recommended.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Grading Timeliness</h3>
+      <p>I take deadlines seriously and expect you to turn everything in on time. In return:</p>
+      <ul style="padding-left:1.5rem;">
+        <li>Programming assignments will be returned within two weeks.</li>
+        <li>All quizzes will be returned before the next class.</li>
+        <li>Grades are kept up to date on <a href="https://d2l.arizona.edu/d2l/home/1703917">D2L</a>.</li>
+      </ul>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Regrades for Programming Assignments</h3>
+      <p>If you lose points due to failing test cases, the regrade policy is:</p>
+      <ol style="padding-left:1.5rem;">
+        <li>You fix the code and resubmit it.</li>
+        <li>We re-execute your program on all test cases, yielding a new grade.</li>
+        <li>We apply a penalty. The minimum penalty is 10% per unique bug, but can be more; the more significant the changes, the higher the penalty.</li>
+      </ol>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Incompletes and Withdrawals</h3>
+      <p>Requests for incomplete (I) or withdrawal (W) must be made in accordance with University policies, available at <a href="https://catalog.arizona.edu/policy/courses-credit/grading/grading-system">the University Catalog</a>.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.5rem;">Important Note on Grading</h3>
+      <p>Your grade will be the one you earn. Under no circumstances will your graduation or visa status affect your grade. This includes situations such as: (1) your parents are coming for graduation, (2) relatives are flying in from halfway around the world, (3) you have a job lined up and have to start immediately, or (4) you got all A's up to this point.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scheduled Topics — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Scheduled Topics</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 1</span>
+        <span>Introduction / Developing Parallel Programs</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 2</span>
+        <span>Developing Parallel Programs</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 3</span>
+        <span>Developing Parallel Programs</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 4</span>
+        <span>Concurrency / Critical Sections</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 5</span>
+        <span>Locks and Barriers</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 6</span>
+        <span>Scientific Parallel Programming and Semaphores</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 7</span>
+        <span>Semaphores and Midterm</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 8</span>
+        <span>Midterm Review and Semaphores</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 9</span>
+        <span>Monitors</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 10</span>
+        <span>Monitors and Designing Concurrent Programs</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 11</span>
+        <span>Message Passing, File Servers, Interacting Peers</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 12</span>
+        <span>Peer to Peer and MPI</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 13</span>
+        <span>Asynchronous and Synchronous Message Passing</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--border);">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 14</span>
+        <span>Distributed Computing and MapReduce</span>
+      </div>
+      <div style="display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;">
+        <span style="min-width:70px;font-weight:700;font-size:.85rem;color:var(--gray);flex-shrink:0;">Week 15</span>
+        <span>Logical Clocks and Review for Final</span>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Illnesses and Emergencies — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Illnesses and Emergencies</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <ul class="topic-list">
+        <li>If you are sick, stay home. Except for seeking medical care, avoid contact with others and do not travel.</li>
+        <li>Notify me if you will be missing up to one week of course meetings and/or assignment deadlines.</li>
+        <li>If you must miss the equivalent of more than one week of class and have an emergency, the Dean of Students is the proper office to contact (<a href="mailto:DOS-deanofstudents@email.arizona.edu">DOS-deanofstudents@email.arizona.edu</a>). Qualified emergencies include: birth of a child, mental health hospitalization, domestic violence matter, house fire, hospitalization for physical health (concussion, emergency surgery, coma, COVID-19 complications, ICU), death of immediate family, Title IX matters, etc.</li>
+        <li>There is no guarantee of an extension when you are absent from class and/or miss a deadline.</li>
+      </ul>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obtaining Help — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Obtaining Help</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Course Help</h3>
+      <p>Come to office hours early! Office hours tend to be very busy right before assignments are due. Starting early and coming well before the deadline gives you a better chance of getting help.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">University Resources</h3>
+
+      <div style="padding:.7rem 0;border-bottom:1px solid var(--border);">
+        <div style="font-weight:700;margin-bottom:.3rem;">Academic Advising</div>
+        <div style="font-size:.9rem;color:var(--text);">For questions about your academic progress or degree program, contact your department's academic advisor. The Advising Resource Center can guide you toward university resources. CS major students: email <a href="mailto:advising@cs.arizona.edu">advising@cs.arizona.edu</a>.</div>
+      </div>
+
+      <div style="padding:.7rem 0;border-bottom:1px solid var(--border);">
+        <div style="font-weight:700;margin-bottom:.3rem;">Life Challenges</div>
+        <div style="font-size:.9rem;color:var(--text);">If you face unexpected barriers to your success, the Dean of Students Office is a central support resource. Reach them at 520-621-2057 or <a href="mailto:DOS-deanofstudents@email.arizona.edu">DOS-deanofstudents@email.arizona.edu</a>.</div>
+      </div>
+
+      <div style="padding:.7rem 0;border-bottom:1px solid var(--border);">
+        <div style="font-weight:700;margin-bottom:.3rem;">Physical and Mental Health</div>
+        <div style="font-size:.9rem;color:var(--text);">Campus Health provides quality medical and mental health care. Medical appointments: 520-621-9202. After Hours care: 520-570-7898. Counseling &amp; Psych Services (CAPS) 24/7 hotline: 520-621-3334.</div>
+      </div>
+
+      <div style="padding:.7rem 0;">
+        <div style="font-weight:700;margin-bottom:.3rem;">UA Ombuds</div>
+        <div style="font-size:.9rem;color:var(--text);">The <a href="https://ombuds.arizona.edu/">UA Ombuds Office</a> helps with a wide variety of issues, concerns, questions, conflicts, and challenges. Their primary mission is to assist in resolving conflict, facilitating communication, and providing feedback on systemic concerns. Communications are confidential and off-the-record.</div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classroom Conduct — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Classroom Conduct</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:1.25rem;">
+
+      <section>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);margin-bottom:.75rem;">
+          Dept. of Computer Science Code of Conduct
+        </h3>
+        <p>
+          The Department of Computer Science is committed to providing and maintaining a
+          supportive educational environment for all. We strive to be welcoming and inclusive,
+          respect privacy and confidentiality, behave respectfully and courteously, and practice
+          intellectual honesty. Disruptive behaviors will not be tolerated. The complete
+          <a href="https://www.cs.arizona.edu/sites/default/files/codeofconduct.pdf"
+             target="_blank">CS Code of Conduct (PDF)</a>
+          describes these expectations in full. We expect every member of this class to adhere
+          to this code, as well as the UA Student Code of Conduct.
+        </p>
+      </section>
+
+      <section>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);margin-bottom:.75rem;">
+          Classroom Behavior Policy
+        </h3>
+        <p style="margin-bottom:.6rem;">
+          To foster a positive learning environment, students and instructors share
+          responsibility for maintaining a safe, welcoming, and inclusive space where everyone
+          can challenge themselves to succeed. Our focus during lecture is on the material at
+          hand, not on extraneous activities such as texting, chatting, reading unrelated
+          material, making phone calls, or web surfing.
+        </p>
+        <p style="margin-bottom:.6rem;">
+          Students are asked to refrain from disruptive conversations during lecture. Anyone
+          who continues to disrupt the class will be asked to leave and may be reported to the
+          Dean of Students.
+        </p>
+        <p>
+          Please also refrain from using personal electronics &mdash; such as laptops and
+          tablets &mdash; during lecture, except for the purpose of taking notes.
+        </p>
+      </section>
+
+      <section>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);margin-bottom:.75rem;">
+          Threatening Behavior Policy
+        </h3>
+        <p>
+          The UA Threatening Behavior by Students Policy prohibits threats of physical harm to
+          any member of the University community, including threats to oneself. See the
+          <a href="http://policy.arizona.edu/education-and-student-affairs/threatening-behavior-students"
+             target="_blank">full policy</a> for details.
+        </p>
+      </section>
+
+      <section>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);margin-bottom:.75rem;">
+          UA Nondiscrimination and Anti-Harassment Policy
+        </h3>
+        <p>
+          The University of Arizona is committed to creating and maintaining an environment
+          free of discrimination. See the
+          <a href="http://policy.arizona.edu/human-resources/nondiscrimination-and-anti-harassment-policy"
+             target="_blank">UA Nondiscrimination and Anti-Harassment Policy</a> for the
+          complete statement and reporting procedures.
+        </p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Addressing Students — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Addressing Students</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>What is visible to me is the class roster in UAccess. Please ensure that your identifying information in UAccess is up to date, so that I will know how you prefer to be addressed. In addition, I ask students to address each other in their preferred way.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malware Policy — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Malware Policy</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p style="background:#fef3c7;border-left:3px solid #f59e0b;padding:.6rem .9rem;border-radius:0 6px 6px 0;font-size:.9rem;">Do not turn in "malware" as a prank. Malware is software that intentionally does harm to a computer, computer data, computer networks, etc. Submitting malware is a federal crime (see <a href="https://www.fas.org/sgp/crs/misc/97-1025.pdf">this reference</a> for more information). If you turn in malware, I will refer the situation to the proper law enforcement authorities and recommend a harsh punishment.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessibility and Accommodations — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Accessibility and Accommodations</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>At the University of Arizona, we strive to make learning experiences as accessible as possible. If you anticipate or experience barriers based on disability or pregnancy, please contact the <a href="https://drc.arizona.edu/">Disability Resource Center</a> at 520-621-3268 to establish reasonable accommodations.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Safety — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Safety on Campus and in the Classroom</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <p>For a list of emergency procedures for all types of incidents, please visit the website of the Critical Incident Response Team (CIRT) at <a href="https://cirt.arizona.edu/case-emergency/overview">cirt.arizona.edu/case-emergency/overview</a>.</p>
+
+      <p>Also watch the safety video available at <a href="https://arizona.sabacloud.com/Saba/Web_spf/NA7P1PRD161/app/me/ledetail;spf-url=common%2Flearningeventdetail%2Fcrtfy000000000003841">arizona.sabacloud.com</a>.</p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crisis Contacts — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Crisis Contacts</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:1.25rem;">
+
+      <p style="font-size:.9rem;color:var(--gray);">
+        If you or someone you know is in crisis, please reach out. Help is available 24 hours
+        a day. You are not alone.
+      </p>
+
+      <!-- ── UA Resources ── -->
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);">
+        UA &amp; Local Resources
+      </h3>
+
+      <div style="display:flex;flex-direction:column;gap:0;">
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">Community-Wide Crisis Line</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">520-622-6000</div>
+          <div style="font-size:.875rem;color:var(--gray);margin-bottom:.3rem;">Available 24 hours a day, 7 days a week.</div>
+          <a href="http://www.namisa.org/crisis-information.html" target="_blank"
+             style="font-size:.8rem;font-weight:600;">namisa.org/crisis-information</a>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">UA Counseling and Psychological Services (CAPS)</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">520-621-3334</div>
+          <div style="font-size:.875rem;color:var(--gray);">Monday&ndash;Friday. Walk-in triage available 9:00 am&ndash;4:00 pm.</div>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">friend2friend &mdash; UA Peer Support</div>
+          <div style="font-size:.875rem;color:var(--gray);margin-bottom:.3rem;">
+            Student-to-student peer support program at the University of Arizona.
+          </div>
+          <a href="http://friend2friend.health.arizona.edu/" target="_blank"
+             style="font-size:.8rem;font-weight:600;">friend2friend.health.arizona.edu</a>
+        </div>
+
+        <div style="padding:.85rem 0;">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">OASIS &mdash; Support for Sexual Assault, Relationship Violence &amp; Stalking</div>
+          <div style="font-size:.875rem;color:var(--gray);margin-bottom:.3rem;">
+            Confidential campus and community resources for survivors of sexual assault,
+            relationship violence, and stalking.
+          </div>
+          <a href="https://www.health.arizona.edu/oasis-campus-and-community-resources"
+             target="_blank" style="font-size:.8rem;font-weight:600;">health.arizona.edu/oasis</a>
+        </div>
+
+      </div>
+
+      <!-- ── National Hotlines ── -->
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);margin-top:.25rem;">
+        National Hotlines
+      </h3>
+
+      <div style="display:flex;flex-direction:column;gap:0;">
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">National Suicide Prevention Lifeline</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">1-800-273-TALK &nbsp;<span style="font-size:.85rem;font-weight:400;color:var(--gray);">(1-800-273-8255)</span></div>
+          <div style="font-size:.875rem;color:var(--gray);margin-bottom:.3rem;">
+            Free, confidential crisis support available 24/7 for anyone in suicidal crisis
+            or emotional distress.
+          </div>
+          <a href="http://www.suicidepreventionlifeline.org/" target="_blank"
+             style="font-size:.8rem;font-weight:600;">suicidepreventionlifeline.org</a>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">Crisis Text Line</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">Text HOME to 741741</div>
+          <div style="font-size:.875rem;color:var(--gray);margin-bottom:.3rem;">
+            Available from anywhere in the US, anytime, for any type of crisis.
+          </div>
+          <a href="https://www.crisistextline.org/" target="_blank"
+             style="font-size:.8rem;font-weight:600;">crisistextline.org</a>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">Trevor Project &mdash; LGBTQ+ Youth</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.15rem;">TrevorLifeline: 1-866-488-7386</div>
+          <div style="font-size:.875rem;color:var(--gray);margin-bottom:.15rem;">Available 24 hours a day, 7 days a week.</div>
+          <div style="font-size:.875rem;color:var(--gray);">
+            <strong>TrevorText:</strong> Text TREVOR to 1-202-304-1200
+          </div>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">Veterans' Suicide Prevention</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">1-800-273-TALK &nbsp;<span style="font-size:.85rem;font-weight:400;color:var(--gray);">(1-800-273-8255)</span></div>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">SAMHSA Treatment Referral Hotline &mdash; Substance Abuse</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">1-800-662-HELP &nbsp;<span style="font-size:.85rem;font-weight:400;color:var(--gray);">(1-800-662-4357)</span></div>
+          <div style="font-size:.875rem;color:var(--gray);">
+            Substance Abuse and Mental Health Services Administration referral line.
+          </div>
+        </div>
+
+        <div style="padding:.85rem 0;border-bottom:1px solid var(--border);">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">National Sexual Assault Hotline</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.25rem;">1-800-656-HOPE &nbsp;<span style="font-size:.85rem;font-weight:400;color:var(--gray);">(1-800-656-4673)</span></div>
+          <div style="font-size:.875rem;color:var(--gray);">Confidential support from a trained staff member.</div>
+        </div>
+
+        <div style="padding:.85rem 0;">
+          <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem;">loveisrespect &mdash; Relationship Abuse</div>
+          <div style="font-size:1.05rem;font-weight:600;color:var(--blue);margin-bottom:.15rem;">1-866-331-9474 &nbsp;<span style="font-size:.85rem;font-weight:400;color:var(--gray);">TTY: 1-866-331-8453</span></div>
+          <div style="font-size:.875rem;color:var(--gray);">
+            <strong>Text:</strong> Text LOVEIS to get help.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Integrity — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Code of Academic Integrity</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Policy</h3>
+      <p>Students are encouraged to share intellectual views and discuss freely the principles and applications of course materials. However, graded work must be the product of independent effort unless otherwise instructed. Students are expected to adhere to the UA Code of Academic Integrity as described in the UA General Catalog. See the policy at <a href="https://deanofstudents.arizona.edu/policies/code-academic-integrity">deanofstudents.arizona.edu/policies/code-academic-integrity</a>.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Consequences</h3>
+      <p style="background:#fef3c7;border-left:3px solid #f59e0b;padding:.6rem .9rem;border-radius:0 6px 6px 0;font-size:.9rem;">If you violate the code of academic integrity in any way, I will report you to the Dean of Students. Any violation on a programming assignment, quiz, or final exam will result in a <strong>minimum</strong> sanction of a <strong>zero on the work submitted</strong> and <strong>a full letter grade reduction of the final grade</strong>.</p>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);margin-top:.25rem;">Prohibited Activities</h3>
+      <ul class="topic-list">
+        <li>Uploading material (including your programs) from this course to any website other than D2L or the class Piazza is strictly prohibited and constitutes a violation of the course policy and academic integrity.</li>
+        <li>Obtaining material associated with this course (including programs) from sites such as Chegg, Course Hero, etc., or accessing these sites during a quiz or exam, is a violation of academic integrity.</li>
+        <li>Using artificial intelligence tools to write your programming assignments or to help you at all is a violation of academic honesty. This includes, but is not limited to, ChatGPT, similar tools, CoPilot, and similar tools.</li>
+      </ul>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Additional Resources — CSc 422 Spring 2026</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="site-name">David K. Lowenthal &nbsp;<span>/ UA CS</span></div>
+    <ul>
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html" class="active">Teaching</a></li>
+      <li><a href="../../research/index.html">Research</a></li>
+      <li><a href="../../publications/index.html">Publications</a></li>
+      <li><a href="../../students/index.html">Students</a></li>
+      <li><a href="../../../vita.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="course-hero">
+  <div class="course-hero-inner">
+    <h1>CSc 422: Introduction to Parallel and Distributed Programming</h1>
+    <p class="subtitle">Spring 2026 &nbsp;·&nbsp; University of Arizona &nbsp;·&nbsp; David K. Lowenthal</p>
+  </div>
+</div>
+
+<div class="course-nav">
+  <div class="course-nav-inner">
+    <a href="index.html">Basic Info</a>
+    <a href="lecs.html">Lectures &amp; Examples</a>
+    <a href="duedates.html">Due Dates</a>
+    <a href="grading.html">Grading</a>
+    <a href="topics.html">Topics</a>
+    <a href="readings.html">Reading</a>
+    <a href="communications.html">Communications</a>
+    <a href="honesty.html">Academic Integrity</a>
+    <a href="../../../teaching/csc422-spring26/syllabus.html">Full Syllabus</a>
+  </div>
+</div>
+
+<main>
+  <div class="card">
+    <div class="card-header">Additional Resources &amp; Subject to Change</div>
+    <div class="card-body" style="display:flex;flex-direction:column;gap:.85rem;">
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);">
+        Additional Resources for Students
+      </h3>
+
+      <ul class="topic-list">
+        <li>
+          <span>
+            <strong>UA Academic Policies and Procedures</strong> &mdash;
+            a comprehensive guide to university academic rules, registration, grading, and more.
+            <br>
+            <a href="http://catalog.arizona.edu/policies" target="_blank">catalog.arizona.edu/policies</a>
+          </span>
+        </li>
+        <li>
+          <span>
+            <strong>Student Assistance and Advocacy</strong> &mdash;
+            the Dean of Students office provides support for students navigating personal,
+            academic, or financial challenges.
+            <br>
+            <a href="https://deanofstudents.arizona.edu/support/student-assistance" target="_blank">deanofstudents.arizona.edu/support/student-assistance</a>
+          </span>
+        </li>
+      </ul>
+
+      <h3 style="font-size:1rem;font-weight:700;color:var(--navy);padding-bottom:.3rem;border-bottom:2px solid var(--border);margin-top:.5rem;">
+        Subject to Change Statement
+      </h3>
+
+      <p>
+        Information contained in the course syllabus, other than the grade and absence policy,
+        may be subject to change with advance notice, as deemed appropriate by the instructor.
+        Students will be notified of any changes via Piazza.
+      </p>
+
+    </div>
+  </div>
+</main>
+
+<footer>&copy; David K. Lowenthal &mdash; Department of Computer Science, University of Arizona</footer>
+
+</body>
+</html>
